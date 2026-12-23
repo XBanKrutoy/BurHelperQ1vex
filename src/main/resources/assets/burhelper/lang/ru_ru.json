@@ -1,0 +1,16 @@
+{
+  "key.category.burhelper.controls": "BurHelper",
+  "key.burhelper.open_gui": "Открыть меню BurHelper",
+  "key.burhelper.toggle_overlay": "Включить/выключить подсветку",
+  "burhelper.title": "BUR HELPER",
+  "burhelper.subtitle": "Настройки визуальной зоны 3×3",
+  "burhelper.status.on": "Подсветка: ВКЛ",
+  "burhelper.status.off": "Подсветка: ВЫКЛ",
+  "burhelper.fill.on": "Заливка: ВКЛ",
+  "burhelper.fill.off": "Заливка: ВЫКЛ",
+  "burhelper.color": "Цвет: %s",
+  "burhelper.opacity": "Прозрачность: %s%%",
+  "burhelper.detected": "Бур 3×3 обнаружен",
+  "burhelper.not_detected": "Возьми кирку с зачарованием Бур 3×3",
+  "burhelper.done": "Готово"
+}

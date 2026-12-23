@@ -1,0 +1,16 @@
+{
+  "key.category.burhelper.controls": "BurHelper",
+  "key.burhelper.open_gui": "Open BurHelper menu",
+  "key.burhelper.toggle_overlay": "Toggle overlay",
+  "burhelper.title": "BUR HELPER",
+  "burhelper.subtitle": "3x3 visual area settings",
+  "burhelper.status.on": "Overlay: ON",
+  "burhelper.status.off": "Overlay: OFF",
+  "burhelper.fill.on": "Fill: ON",
+  "burhelper.fill.off": "Fill: OFF",
+  "burhelper.color": "Color: %s",
+  "burhelper.opacity": "Opacity: %s%%",
+  "burhelper.detected": "Bur 3x3 detected",
+  "burhelper.not_detected": "Hold a pickaxe with Bur 3x3 enchantment",
+  "burhelper.done": "Done"
+}

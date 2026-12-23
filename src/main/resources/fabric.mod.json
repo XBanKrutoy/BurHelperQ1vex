@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "burhelper",
+  "version": "${version}",
+  "name": "BurHelper",
+  "description": "Visual 3x3 mining-area helper for custom Bur pickaxes.",
+  "authors": ["BurHelper"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.burhelper.BurHelperClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
