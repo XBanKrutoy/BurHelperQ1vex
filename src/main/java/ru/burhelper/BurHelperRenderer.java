@@ -18,7 +18,6 @@ public final class BurHelperRenderer {
     private BurHelperRenderer() {}
 
     public static void register() {
-        // 1.21.11 uses the vanilla Gizmos pipeline for debug/world overlays.
         WorldRenderEvents.END_EXTRACTION.register(context -> collectOverlay());
     }
 
@@ -34,10 +33,9 @@ public final class BurHelperRenderer {
         int alpha = Math.max(1, Math.min(255, Math.round((100 - BurHelperConfig.transparency) * 2.55f)));
         int fill = (alpha << 24) | (BurHelperConfig.red() << 16) | (BurHelperConfig.green() << 8) | BurHelperConfig.blue();
         GizmoStyle style = BurHelperConfig.fillEnabled
-                ? GizmoStyle.filledAndStroked(stroke, 2.0f, fill)
+                ? GizmoStyle.strokeAndFill(stroke, 2.0f, fill)
                 : GizmoStyle.stroke(stroke, 2.0f);
 
-        // The level renderer exposes a scoped collector for per-frame debug gizmos.
         try (Gizmos.TemporaryCollection ignored = client.levelRenderer.collectPerFrameGizmos()) {
             for (int u = -1; u <= 1; u++) {
                 for (int v = -1; v <= 1; v++) {
