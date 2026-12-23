@@ -5,8 +5,7 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.client.KeyMapping;
-import net.minecraft.client.Minecraft;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import org.lwjgl.glfw.GLFW;
 
 public final class BurHelperClient implements ClientModInitializer {
@@ -18,7 +17,7 @@ public final class BurHelperClient implements ClientModInitializer {
         BurHelperConfig.load();
         BurHelperRenderer.register();
         KeyMapping.Category category = KeyMapping.Category.register(
-                ResourceLocation.fromNamespaceAndPath(MOD_ID, "main")
+                Identifier.fromNamespaceAndPath(MOD_ID, "main")
         );
         openGuiKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 "key.burhelper.open_gui", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_O, category
@@ -30,5 +29,4 @@ public final class BurHelperClient implements ClientModInitializer {
             }
         });
     }
-
 }
